@@ -1,4 +1,3 @@
-# Commands list
 * Ping site factory
 ```./bin/AcquiaSiteFactoryCli app:ping```
 * List all backups
